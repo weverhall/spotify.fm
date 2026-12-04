@@ -1,4 +1,10 @@
-FROM node:24-alpine AS builder
+FROM node:24-alpine AS base
+
+RUN apk upgrade --no-cache
+
+###
+
+FROM base AS builder
 
 ENV NEXT_TELEMETRY_DISABLED=1
 
@@ -16,9 +22,7 @@ RUN npm run build
 
 ###
 
-FROM node:24-alpine AS runner
-
-RUN apk upgrade --no-cache
+FROM base AS runner
 
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV NODE_ENV=production
