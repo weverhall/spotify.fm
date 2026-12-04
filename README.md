@@ -12,13 +12,16 @@ See the [instructions](docs/instructions.md) for a full walkthrough.
 - All-time playcount for every track
 - Filter by artist, search the table, or sort by any column
 
+Since December 2026, Last.fm began requiring an active Pro subscription on the account that owns an API key for all methods except scrobbling and authentication. The `chart.getTopTracks` API call this project uses now fails. Unfortunately, this means that the home page data will be stale.
+
 ![Home page](docs/home.png)
 
 ### Spotify Top Tracks
 - Your most played tracks on Spotify for the last 4 weeks, 6 months and 1 year
 - Play the tracks on the page using Spotify's embedded player
 - Save favorites that persist between visits
-- Note that Spotify only lets invited accounts log in to apps in development mode, so please send me your Spotify account email at weverhall@gmail.com to get access!
+
+Note that Spotify only lets invited accounts log in to apps in development mode, so please send me your Spotify account email at weverhall@gmail.com to get access!
 
 ![My Tracks page](docs/my-tracks.png)
 
